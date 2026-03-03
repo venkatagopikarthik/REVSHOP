@@ -1,0 +1,544 @@
+2026-02-27 06:53:03 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 06:53:29 [ERROR] com.revshop.service.UserService - Password must be at least 8 characters and contain a digit
+2026-02-27 06:53:47 [INFO] com.revshop.dao.UserDAO - Credentials validated successfull!!!!
+2026-02-27 06:53:47 [WARN] com.revshop.service.UserService - Invalid email or password
+2026-02-27 06:56:23 [ERROR] com.revshop.service.UserService - Password must be at least 8 characters and contain a digit
+2026-02-27 06:56:46 [INFO] com.revshop.dao.UserDAO - Credentials validated successfull!!!!
+2026-02-27 06:56:46 [WARN] com.revshop.service.UserService - Invalid email or password
+2026-02-27 07:00:09 [ERROR] com.revshop.service.UserService - Name cannot be empty
+2026-02-27 07:00:27 [ERROR] com.revshop.service.UserService - Password must be at least 8 characters and contain a digit
+2026-02-27 07:36:09 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 07:36:24 [ERROR] com.revshop.service.UserService - Invalid email format
+2026-02-27 07:36:43 [ERROR] com.revshop.service.UserService - Password must be at least 8 characters and contain a digit
+2026-02-27 07:37:08 [INFO] com.revshop.dao.UserDAO - User created successfully
+2026-02-27 07:37:08 [INFO] com.revshop.service.UserService - Seller user registered successfully
+2026-02-27 07:37:30 [INFO] com.revshop.dao.SellerDAO - Seller registered successfully
+2026-02-27 07:37:49 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 07:37:49 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 07:39:12 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 07:39:23 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 07:39:23 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 07:39:26 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 07:39:26 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 07:39:35 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 07:39:35 [INFO] com.revshop.service.SellerService - No low stock products
+2026-02-27 07:48:08 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 07:48:22 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 07:48:22 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 07:48:28 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 07:48:47 [ERROR] com.revshop.service.SellerService - Invalid category name
+2026-02-27 07:57:50 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 07:58:14 [INFO] com.revshop.dao.UserDAO - User created successfully
+2026-02-27 07:58:14 [INFO] com.revshop.service.UserService - User registered successfully
+2026-02-27 07:58:29 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 07:58:29 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 07:58:33 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 07:58:33 [WARN] com.revshop.service.ProductService - No products available
+2026-02-27 07:59:15 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 07:59:15 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 07:59:32 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 07:59:41 [ERROR] com.revshop.service.SellerService - Invalid category name
+2026-02-27 08:05:21 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 08:05:21 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 08:05:26 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 08:11:18 [INFO] com.revshop.config.DatabaseConfig - Database Connection has been created
+2026-02-27 08:11:31 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 08:11:31 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 08:12:41 [INFO] com.revshop.dao.ProductDAO - Product added successfully
+2026-02-27 08:12:49 [WARN] com.revshop.service.SellerService - No orders found
+2026-02-27 08:13:02 [ERROR] com.revshop.dao.CategoryDAO - Error fetching categories
+java.sql.SQLNonTransientConnectionException: No operations allowed after connection closed.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:111)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:98)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:90)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:64)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:74)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:73)
+	at com.mysql.cj.jdbc.ConnectionImpl.createStatement(ConnectionImpl.java:1058)
+	at com.mysql.cj.jdbc.ConnectionImpl.createStatement(ConnectionImpl.java:1049)
+	at com.revshop.dao.CategoryDAO.getAllCategories(CategoryDAO.java:22)
+	at com.revshop.service.SellerService.updateProduct(SellerService.java:138)
+	at com.revshop.controllers.SellerController.showSellerMenu(SellerController.java:86)
+	at com.revshop.controllers.SellerController.adminLogin(SellerController.java:49)
+	at com.revshop.App.main(App.java:44)
+Caused by: com.mysql.cj.exceptions.ConnectionIsClosedException: No operations allowed after connection closed.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.NativeSession.checkClosed(NativeSession.java:756)
+	at com.mysql.cj.jdbc.ConnectionImpl.checkClosed(ConnectionImpl.java:556)
+	at com.mysql.cj.jdbc.ConnectionImpl.createStatement(ConnectionImpl.java)
+	... 6 common frames omitted
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:10 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:11 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:11 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:11 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:11 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:18:49 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 08:18:49 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 08:19:04 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 08:19:25 [ERROR] com.revshop.service.SellerService - Invalid category name
+2026-02-27 08:20:10 [INFO] com.revshop.dao.ProductDAO - Product deleted successfully
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:24:45 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:25:00 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 08:25:00 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 08:25:13 [ERROR] com.revshop.service.SellerService - No product found with name 'saree'
+2026-02-27 08:26:44 [INFO] com.revshop.dao.ProductDAO - Product added successfully
+2026-02-27 08:26:59 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s24'
+2026-02-27 08:27:09 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s26'
+2026-02-27 08:27:38 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s26'
+2026-02-27 08:59:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 08:59:18 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 08:59:18 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 08:59:35 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' returned no rows
+2026-02-27 08:59:35 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s26'
+2026-02-27 09:00:04 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' returned no rows
+2026-02-27 09:00:04 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s26'
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:29 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:03:50 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:03:50 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:04:23 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' returned no rows
+2026-02-27 09:04:23 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s26'
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:21 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:22 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:22 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:26:37 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:26:37 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:26:46 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s24' returned no rows
+2026-02-27 09:26:46 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s24'
+2026-02-27 09:26:54 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' found id 2
+2026-02-27 09:26:54 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 09:27:55 [ERROR] com.revshop.service.SellerService - Product name cannot be empty
+2026-02-27 09:28:51 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:28:51 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:28:55 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 09:29:16 [INFO] com.revshop.dao.ProductDAO - Fetched Products success based on keyword!!!
+2026-02-27 09:29:30 [ERROR] com.revshop.dao.CartDAO - Error adding product to cartjava.sql.SQLException: Column count doesn't match value count at row 1
+2026-02-27 09:29:30 [ERROR] com.revshop.service.CartService - Failed to add product to cart
+2026-02-27 09:34:47 [ERROR] com.revshop.dao.CartDAO - Error adding product to cartjava.sql.SQLException: Column count doesn't match value count at row 1
+2026-02-27 09:34:47 [ERROR] com.revshop.service.CartService - Failed to add product to cart
+2026-02-27 09:35:01 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 09:35:01 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 09:35:30 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:35:30 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:35:42 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s24' returned no rows
+2026-02-27 09:35:42 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung s24'
+2026-02-27 09:35:52 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' found id 2
+2026-02-27 09:35:52 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 09:36:35 [ERROR] com.revshop.service.SellerService - Product name cannot be empty
+2026-02-27 09:44:34 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:34 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:34 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:34 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:44:35 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:45:00 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:45:00 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:45:09 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung 26' returned no rows
+2026-02-27 09:45:09 [ERROR] com.revshop.service.SellerService - No product found with name 'samsung 26 '
+2026-02-27 09:45:22 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' found id 2
+2026-02-27 09:45:22 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 09:45:33 [ERROR] com.revshop.service.SellerService - Invalid category name
+2026-02-27 09:45:51 [INFO] com.revshop.dao.ProductDAO - Lookup product 'samsung s26' found id 2
+2026-02-27 09:45:51 [INFO] com.revshop.dao.CategoryDAO - Fetched all categories
+2026-02-27 09:46:17 [INFO] com.revshop.dao.ProductDAO - Product updated successfully
+2026-02-27 09:46:17 [INFO] com.revshop.service.SellerService - Update product request processed
+2026-02-27 09:46:36 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 09:46:42 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 09:46:42 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 09:46:48 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 09:46:48 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 09:46:48 [INFO] com.revshop.service.SellerService - No low stock products
+2026-02-27 09:47:14 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:47:14 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:47:16 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 09:47:33 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 09:47:41 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 09:49:56 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:49:56 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:50:01 [INFO] com.revshop.dao.ProductDAO - Product deleted successfully
+2026-02-27 09:51:16 [INFO] com.revshop.dao.ProductDAO - Product added successfully
+2026-02-27 09:51:53 [ERROR] com.revshop.service.UserService - Password must be at least 8 characters and contain a digit
+2026-02-27 09:52:08 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 09:52:08 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 09:52:13 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 09:52:31 [ERROR] com.revshop.dao.CartDAO - Error adding product to cart
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart_items`, CONSTRAINT `cart_items_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`) ON DELETE CASCADE)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.revshop.dao.CartDAO.addToCart(CartDAO.java:40)
+	at com.revshop.service.CartService.addToCart(CartService.java:39)
+	at com.revshop.controllers.UserController.showUserMenu(UserController.java:110)
+	at com.revshop.controllers.UserController.userLogin(UserController.java:44)
+	at com.revshop.App.main(App.java:38)
+2026-02-27 09:52:31 [ERROR] com.revshop.service.CartService - Failed to add product to cart
+2026-02-27 09:59:11 [ERROR] com.revshop.dao.CartDAO - Error adding product to cart
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`revshop`.`cart_items`, CONSTRAINT `cart_items_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`) ON DELETE CASCADE)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.revshop.dao.CartDAO.addToCart(CartDAO.java:40)
+	at com.revshop.service.CartService.addToCart(CartService.java:39)
+	at com.revshop.controllers.UserController.showUserMenu(UserController.java:110)
+	at com.revshop.controllers.UserController.userLogin(UserController.java:44)
+	at com.revshop.App.main(App.java:38)
+2026-02-27 09:59:11 [ERROR] com.revshop.service.CartService - Failed to add product to cart
+2026-02-27 09:59:21 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 09:59:36 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 10:01:58 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:46 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:03:53 [ERROR] com.revshop.service.UserService - Invalid email format
+2026-02-27 10:04:04 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 10:04:04 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 10:04:15 [ERROR] com.revshop.service.CartService - Product with ID 1 does not exist
+2026-02-27 10:04:31 [INFO] com.revshop.dao.ProductDAO - Fetched Products success based on keyword!!!
+2026-02-27 10:04:31 [WARN] com.revshop.service.ProductService - No matching products found
+2026-02-27 10:04:51 [INFO] com.revshop.dao.ProductDAO - Fetched Products success based on keyword!!!
+2026-02-27 10:05:06 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 10:05:13 [ERROR] com.revshop.dao.CartDAO - Error removing product from cart
+java.sql.SQLException: Subquery returns more than 1 row
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.revshop.dao.CartDAO.removeFromCart(CartDAO.java:59)
+	at com.revshop.service.CartService.removeFromCart(CartService.java:69)
+	at com.revshop.controllers.UserController.showUserMenu(UserController.java:122)
+	at com.revshop.controllers.UserController.userLogin(UserController.java:44)
+	at com.revshop.App.main(App.java:38)
+2026-02-27 10:05:13 [WARN] com.revshop.service.CartService - Product not found in cart
+2026-02-27 10:18:53 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 10:19:01 [INFO] com.revshop.dao.ProductDAO - Fetched Products success based on keyword!!!
+2026-02-27 10:19:13 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 10:19:25 [ERROR] com.revshop.dao.CartDAO - Error removing product from cart
+java.sql.SQLException: Subquery returns more than 1 row
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.revshop.dao.CartDAO.removeFromCart(CartDAO.java:59)
+	at com.revshop.service.CartService.removeFromCart(CartService.java:69)
+	at com.revshop.controllers.UserController.showUserMenu(UserController.java:122)
+	at com.revshop.controllers.UserController.userLogin(UserController.java:44)
+	at com.revshop.App.main(App.java:38)
+2026-02-27 10:19:25 [WARN] com.revshop.service.CartService - Product not found in cart
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:54:06 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:55:14 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 10:55:14 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 10:55:19 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 10:55:53 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 10:56:01 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 10:56:01 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 10:57:55 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 10:57:55 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 10:57:55 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 2
+2026-02-27 10:57:55 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 1
+2026-02-27 10:58:06 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 10:58:06 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 10:58:16 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 10:58:16 [INFO] com.revshop.dao.OrderDAO - order history fetched success..
+2026-02-27 11:07:25 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:25 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:25 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:25 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:25 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:26 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:26 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:26 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:26 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:07:26 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:08:17 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:08:17 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:08:25 [ERROR] com.revshop.dao.CartDAO - Error While Payment!!!!
+java.sql.SQLException: Field 'payment_id' doesn't have a default value
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.revshop.dao.PaymentDAO.makePayment(PaymentDAO.java:28)
+	at com.revshop.service.PaymentService.makePayment(PaymentService.java:79)
+	at com.revshop.controllers.UserController.showUserMenu(UserController.java:160)
+	at com.revshop.controllers.UserController.userLogin(UserController.java:44)
+	at com.revshop.App.main(App.java:38)
+2026-02-27 11:08:25 [ERROR] com.revshop.service.PaymentService - Payment failed
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:15:33 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:16:33 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:16:33 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:16:44 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 11:17:07 [INFO] com.revshop.dao.ReviewDAO - Review added successfully!!!!!
+2026-02-27 11:17:07 [INFO] com.revshop.service.ReviewService - Review added successfully
+2026-02-27 11:17:14 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:17:15 [INFO] com.revshop.dao.ReviewDAO - Reviews Fetched successfully....
+2026-02-27 11:17:24 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 11:17:24 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 11:17:46 [ERROR] com.revshop.service.UserService - New password not strong enough
+2026-02-27 11:18:13 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:18:13 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:18:19 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:18:42 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 11:18:42 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 11:18:44 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:18:44 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:01 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:26:02 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:28:11 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:28:11 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:28:16 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:28:57 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:28:57 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:31:19 [INFO] com.revshop.dao.ProductDAO - Product added successfully
+2026-02-27 11:31:27 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:31:49 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 11:31:49 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 11:31:56 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:31:56 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 11:32:36 [ERROR] com.revshop.service.UserService - Invalid credentials input
+2026-02-27 11:32:49 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:32:49 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:32:57 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:32:57 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 11:33:02 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:33:09 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:33:09 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 11:33:09 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:33:09 [WARN] com.revshop.service.OrderService - Cart is empty; cannot place order
+2026-02-27 11:33:42 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 11:33:46 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:33:46 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:34:05 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 11:34:05 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 11:34:05 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 2
+2026-02-27 11:34:05 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 2
+2026-02-27 11:35:29 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 11:36:03 [ERROR] com.revshop.service.UserService - Invalid email format
+2026-02-27 11:36:16 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:36:16 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:36:20 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:36:20 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 11:36:44 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:37:18 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:37:18 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 11:37:36 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:37:36 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:38:01 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:49:59 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:50:27 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 11:50:31 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:50:31 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:50:37 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 11:50:37 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 11:50:37 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 2
+2026-02-27 11:50:37 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 3
+2026-02-27 11:50:51 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 11:51:03 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:51:03 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:51:11 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:51:11 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 11:51:17 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 11:51:17 [WARN] com.revshop.service.NotificationService - No notifications found
+2026-02-27 11:51:30 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:51:46 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:51:46 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:51:47 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:32 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:52:51 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:52:51 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:52:53 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:53:07 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:53:07 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 11:53:07 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:53:07 [WARN] com.revshop.service.OrderService - Cart is empty; cannot place order
+2026-02-27 11:53:12 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:53:12 [WARN] com.revshop.service.CartService - Cart is empty
+2026-02-27 11:53:28 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 11:53:37 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:53:37 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:53:42 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 11:53:42 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 11:53:42 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 2
+2026-02-27 11:53:42 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 4
+2026-02-27 11:53:52 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 11:53:52 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 11:53:52 [INFO] com.revshop.dao.CartDAO - Notification added Success
+2026-02-27 11:53:52 [INFO] com.revshop.service.NotificationService - Notification added successfully
+2026-02-27 11:53:55 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:03 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 11:59:23 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 11:59:23 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 11:59:30 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 11:59:40 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 11:59:48 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:59:48 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 11:59:53 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 11:59:53 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 11:59:53 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 2
+2026-02-27 11:59:53 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 5
+2026-02-27 11:59:53 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 11:59:53 [INFO] com.revshop.service.OrderService - Reduced stock for product 4: 2 -> 0
+2026-02-27 11:59:53 [INFO] com.revshop.dao.CartDAO - Notification added Success
+2026-02-27 11:59:53 [INFO] com.revshop.service.NotificationService - Notification added successfully
+2026-02-27 12:00:10 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 12:00:10 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 12:00:10 [INFO] com.revshop.dao.CartDAO - Notification added Success
+2026-02-27 12:00:10 [INFO] com.revshop.service.NotificationService - Notification added successfully
+2026-02-27 12:00:12 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 12:00:40 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 12:00:40 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 12:00:44 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 12:00:44 [INFO] com.revshop.dao.ProductDAO - Low products Fetched Success by seller..
+2026-02-27 12:00:59 [INFO] com.revshop.dao.CartDAO - Notifications fetched successfull..
+2026-02-27 13:25:32 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 13:25:32 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 13:26:34 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 13:26:34 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 13:26:46 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:43 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:12:44 [INFO] com.revshop.config.DatabaseConfig - New database connection created
+2026-02-27 15:15:56 [ERROR] com.revshop.service.UserService - Invalid email format
+2026-02-27 15:16:38 [INFO] com.revshop.dao.UserDAO - User created successfully
+2026-02-27 15:16:38 [INFO] com.revshop.service.UserService - User registered successfully
+2026-02-27 15:17:25 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 15:17:25 [WARN] com.revshop.service.UserService - Invalid email or password
+2026-02-27 15:18:24 [INFO] com.revshop.dao.UserDAO - Credentials validated successful
+2026-02-27 15:18:24 [INFO] com.revshop.service.UserService - Login successful
+2026-02-27 15:18:53 [INFO] com.revshop.dao.ProductDAO - All Products Fetched successfully!!!
+2026-02-27 15:20:02 [INFO] com.revshop.service.CartService - Product added to cart successfully
+2026-02-27 15:20:13 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 15:20:13 [INFO] com.revshop.dao.CartDAO - Cart items fetched for user
+2026-02-27 15:20:37 [INFO] com.revshop.dao.OrderDAO - Order added success
+2026-02-27 15:20:37 [INFO] com.revshop.dao.OrderDAO - Orders added success..
+2026-02-27 15:20:37 [INFO] com.revshop.dao.CartDAO - Cleared cart for user 3
+2026-02-27 15:20:37 [INFO] com.revshop.service.OrderService - Order placed successfully. Order ID: 6
+2026-02-27 15:20:37 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 15:20:37 [INFO] com.revshop.service.OrderService - Reduced stock for product 3: 10 -> 5
+2026-02-27 15:20:38 [INFO] com.revshop.dao.CartDAO - Notification added Success
+2026-02-27 15:20:38 [INFO] com.revshop.service.NotificationService - Notification added successfully
+2026-02-27 15:21:04 [INFO] com.revshop.service.PaymentService - Payment processed successfully
+2026-02-27 15:21:04 [INFO] com.revshop.dao.ProductDAO - Stock Updated Successfully ...
+2026-02-27 15:21:04 [INFO] com.revshop.dao.CartDAO - Notification added Success
+2026-02-27 15:21:04 [INFO] com.revshop.service.NotificationService - Notification added successfully
